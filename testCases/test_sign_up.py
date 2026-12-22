@@ -21,10 +21,11 @@ class Test_SignUp:
 
     @allure.severity(allure.severity_level.CRITICAL)
     @allure.title("Verify Signup Url")
-    @allure.description("This test case is to validate Pay360 title functionality ")
+    @allure.description("This test case is to validate Pay360 Sign Up functionality ")
     @allure.link("link")
     @allure.story("Story 1")
     @allure.epic("Epic 1")
+    @allure.tag("smoke", "regression", "Signup")
     @pytest.mark.smoke
     @pytest.mark.regression
     def test_sign_up_003(self):
@@ -52,12 +53,18 @@ class Test_SignUp:
         if self.sp.verify_success_msg()=="Pass":
             self.driver.save_screenshot(
                 "Screenshots\\test_sign_up_003_passed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_sign_up_003_passed",
+                          attachment_type=allure.attachment_type.PNG)
             self.log.info(f"test_sign_up_003 is Passed")
             assert True
         else:
             self.log.info("test_sign_up_003 is failed")
             self.driver.save_screenshot(
                 "Screenshots\\test_sign_up_003_failed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_sign_up_003_failed",
+                          attachment_type=allure.attachment_type.PNG)
             assert False
         self.log.info("test_sign_in_003 is completed")
 
