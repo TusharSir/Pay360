@@ -3568,3 +3568,231 @@ L_001
 2026-12-22 15:49:14,843 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
 2026-12-22 15:49:14,843 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
 2026-12-22 15:49:14,843 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 16:54:33,164 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:54:33,164 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:54:33,164 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:54:33,165 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:54:33,165 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:54:33,165 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:54:33,466 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,466 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,466 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,824 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:54:33,824 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:54:33,824 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:54:33,829 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:54:33,829 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:54:33,829 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:54:33,830 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:54:33,833 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:54:33,895 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,895 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,895 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:54:33,962 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:54:33,962 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:54:33,962 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:54:33,979 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:54:33,979 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:54:33,979 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:54:34,145 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:54:34,145 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:54:34,145 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:54:35,171 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:54:35,172 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:54:35,172 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:54:35,172 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:54:36,162 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:36,162 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:36,162 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:39,340 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:39,340 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:39,340 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:54:48,523 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:54:48,813 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:54:48,813 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:54:48,813 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:54:48,895 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:54:48,895 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:54:48,895 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:54:48,936 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:54:48,936 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:54:48,936 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:54:49,195 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:54:49,195 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:54:49,195 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:54:49,223 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:54:49,223 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:54:49,223 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:54:49,287 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:54:49,287 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:54:49,287 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:54:54,407 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:54:54,407 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:54:54,407 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 16:54:56,590 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 16:56:35,125 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 16:56:35,125 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 16:56:35,125 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 16:56:35,126 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 16:56:35,126 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 16:56:35,126 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 16:56:35,406 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:35,406 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:35,406 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:35,476 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 16:56:35,476 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 16:56:35,476 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 16:56:35,495 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 16:56:35,495 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 16:56:35,495 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 16:56:35,578 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 16:56:35,578 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 16:56:35,578 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 16:56:36,028 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 16:56:36,028 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 16:56:36,028 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 16:56:36,165 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 16:56:36,165 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 16:56:36,165 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 16:56:36,276 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 16:56:36,276 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 16:56:36,276 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 16:56:36,277 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 16:56:36,277 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 16:56:36,277 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 16:56:36,280 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:56:36,280 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:56:36,280 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:56:36,281 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:56:36,281 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:56:36,281 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:56:36,708 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:36,708 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:36,708 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:36,790 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:56:36,790 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:56:36,790 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:56:36,833 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:56:36,833 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:56:36,833 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:56:36,989 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:56:36,989 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:56:36,989 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:56:38,394 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:56:38,394 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:56:38,394 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:56:38,408 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:56:38,408 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:56:38,408 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:56:38,471 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:56:38,471 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:56:38,471 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:56:45,799 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:56:45,799 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:56:45,799 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 16:56:45,800 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:56:45,800 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:56:45,800 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 16:56:46,148 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,148 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,148 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,380 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:56:46,380 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:56:46,380 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:56:46,382 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 16:56:46,384 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:56:46,384 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:56:46,384 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 16:56:46,385 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:56:46,385 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:56:46,385 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 16:56:46,485 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,485 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,485 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:56:46,654 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:56:46,654 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:56:46,654 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 16:56:46,765 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:56:46,765 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:56:46,765 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 16:56:46,916 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:56:46,916 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:56:46,916 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:56:47,632 - INFO -test_sign_in_002 -94 -test_sign_in_002 is completed
+2026-12-22 16:56:48,581 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:56:48,581 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:56:48,581 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:56:51,868 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:56:51,868 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:56:51,868 - WARNING -_process_logs -168 -The chromedriver version (152.0.7977.54) detected in PATH at C:\Users\dell\Downloads\chromedriver-win64 (1)\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (159.0.8154.113); currently, chromedriver 159.0.8154.112 is recommended for chrome 159.*, so it is advised to delete the driver in PATH and retry
+2026-12-22 16:57:00,667 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:57:00,667 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:57:00,667 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 16:57:00,668 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:57:00,668 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:57:00,668 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 16:57:28,676 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:57:28,676 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:57:28,676 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 16:57:28,716 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:57:28,716 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:57:28,716 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 16:57:28,734 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:57:28,734 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:57:28,734 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 16:57:28,809 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:57:28,809 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:57:28,809 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 16:57:28,823 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:57:28,823 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:57:28,823 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 16:57:28,837 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:57:28,837 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:57:28,837 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 16:57:33,907 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:57:33,907 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:57:33,907 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 16:57:35,935 - INFO -test_sign_up_003 -62 -test_sign_up_003 is failed
+2026-12-22 16:57:35,935 - INFO -test_sign_up_003 -62 -test_sign_up_003 is failed
+2026-12-22 16:57:35,935 - INFO -test_sign_up_003 -62 -test_sign_up_003 is failed
