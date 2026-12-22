@@ -1,0 +1,11 @@
+[32mINFO    [0m root:test_sign_up.py:28 test_sign_up_003 is Started
+[32mINFO    [0m root:test_sign_up.py:29 Openning Browser
+[32mINFO    [0m root:test_sign_up.py:31 Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+[32mINFO    [0m root:test_sign_up.py:34 Entering FullName--> 
+[32mINFO    [0m root:test_sign_up.py:36 Entering Username--> 
+[32mINFO    [0m root:test_sign_up.py:38 Select Dropdown as ADMIN
+[32mINFO    [0m root:test_sign_up.py:40 Entering Password--> 
+[32mINFO    [0m root:test_sign_up.py:42 Entering confirm_pass--> 
+[32mINFO    [0m root:test_sign_up.py:44 CLicking Create Account--> 
+[32mINFO    [0m root:test_sign_up.py:49 test_sign_up_003 is Passed
+[32mINFO    [0m root:test_sign_up.py:56 test_sign_in_003 is completed

@@ -1,0 +1,7 @@
+[32mINFO    [0m root:test_login.py:22 test_Page_Title_001 is started
+[32mINFO    [0m root:test_login.py:23 Openning Browser
+[32mINFO    [0m root:test_login.py:25 Go to this Url--> https://apps.credence.in/digital-payments/
+[32mINFO    [0m root:test_login.py:28 test_Page_Title_001 is Passed
+[32mINFO    [0m root:test_login.py:29 Page Title is Credence Pay360 | Digital Payments & Cards
+[32mINFO    [0m root:test_login.py:32 test_Page_Title_001 is Failed
+[32mINFO    [0m root:test_login.py:33 test_Page_Title_001 is Completed

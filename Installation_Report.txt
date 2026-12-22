@@ -1,0 +1,262 @@
+CREDENCE - PYTHON LIBRARY INSTALLATION REPORT
+Started: 22-12-2026 12:33:55.20
+============================================================
+    CREDENCE - PYTHON LIBRARY INSTALLER
+============================================================
+Python executable: C:\Python314\python.exe
+3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]
+
+Upgrading pip...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pip in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (26.2.1)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+   ---------------------------------------- 2.0/2.0 MB 11.3 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.1
+    Uninstalling pip-26.2.1:
+      Successfully uninstalled pip-26.2.1
+  WARNING: The scripts pip.exe, pip3.14.exe and pip3.exe are installed in 'C:\Users\Credence\AppData\Roaming\Python\Python314\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed pip-26.3.1
+[PASS] pip upgrade
+pip 26.3.1 from C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages\pip (python 3.14)
+
+Installing required libraries...
+
+Installing pytest...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest) (2.19.2)
+[PASS] pytest
+
+Installing selenium...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: selenium in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (4.39.0)
+Requirement already satisfied: urllib3<3.0,>=2.5.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from urllib3[socks]<3.0,>=2.5.0->selenium) (2.6.2)
+Requirement already satisfied: trio<1.0,>=0.31.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from selenium) (0.32.0)
+Requirement already satisfied: trio-websocket<1.0,>=0.12.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from selenium) (0.12.2)
+Requirement already satisfied: certifi>=2025.10.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from selenium) (2026.1.4)
+Requirement already satisfied: typing_extensions<5.0,>=4.15.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from selenium) (4.15.0)
+Requirement already satisfied: websocket-client<2.0,>=1.8.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from selenium) (1.9.0)
+Requirement already satisfied: attrs>=23.2.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (25.4.0)
+Requirement already satisfied: sortedcontainers in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (2.4.0)
+Requirement already satisfied: idna in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (3.11)
+Requirement already satisfied: outcome in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (1.3.0.post0)
+Requirement already satisfied: sniffio>=1.3.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (1.3.1)
+Requirement already satisfied: cffi>=1.14 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio<1.0,>=0.31.0->selenium) (2.0.0)
+Requirement already satisfied: wsproto>=0.14 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from trio-websocket<1.0,>=0.12.2->selenium) (1.3.2)
+Requirement already satisfied: pysocks!=1.5.7,<2.0,>=1.5.6 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from urllib3[socks]<3.0,>=2.5.0->selenium) (1.7.1)
+Requirement already satisfied: pycparser in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from cffi>=1.14->trio<1.0,>=0.31.0->selenium) (2.23)
+Requirement already satisfied: h11<1,>=0.16.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from wsproto>=0.14->trio-websocket<1.0,>=0.12.2->selenium) (0.16.0)
+[PASS] selenium
+
+Installing pytest-xdist...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-xdist in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (3.8.0)
+Requirement already satisfied: execnet>=2.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-xdist) (2.1.2)
+Requirement already satisfied: pytest>=7.0.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-xdist) (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-xdist) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-xdist) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-xdist) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-xdist) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-xdist) (2.19.2)
+[PASS] pytest-xdist
+
+Installing pytest-html...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-html in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (4.1.1)
+Requirement already satisfied: jinja2>=3.0.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-html) (3.1.6)
+Requirement already satisfied: pytest-metadata>=2.0.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-html) (3.1.1)
+Requirement already satisfied: pytest>=7.0.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-html) (9.0.2)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from jinja2>=3.0.0->pytest-html) (3.0.3)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-html) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-html) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-html) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-html) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7.0.0->pytest-html) (2.19.2)
+[PASS] pytest-html
+
+Installing pytest-sugar...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-sugar in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (1.1.1)
+Requirement already satisfied: pytest>=6.2.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-sugar) (9.0.2)
+Requirement already satisfied: termcolor>=2.1.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-sugar) (3.3.0)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.0->pytest-sugar) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.0->pytest-sugar) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.0->pytest-sugar) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.0->pytest-sugar) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.0->pytest-sugar) (2.19.2)
+[PASS] pytest-sugar
+
+Installing pytest-cov...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-cov in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (7.0.0)
+Requirement already satisfied: coverage>=7.10.6 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from coverage[toml]>=7.10.6->pytest-cov) (7.13.1)
+Requirement already satisfied: pluggy>=1.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-cov) (1.6.0)
+Requirement already satisfied: pytest>=7 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-cov) (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7->pytest-cov) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7->pytest-cov) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7->pytest-cov) (25.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=7->pytest-cov) (2.19.2)
+[PASS] pytest-cov
+
+Installing openpyxl...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: openpyxl in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (3.1.5)
+Requirement already satisfied: et-xmlfile in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from openpyxl) (2.0.0)
+[PASS] openpyxl
+
+Installing allure-pytest...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: allure-pytest in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (2.15.3)
+Requirement already satisfied: pytest>=4.5.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from allure-pytest) (9.0.2)
+Requirement already satisfied: allure-python-commons==2.15.3 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from allure-pytest) (2.15.3)
+Requirement already satisfied: attrs>=16.0.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from allure-python-commons==2.15.3->allure-pytest) (25.4.0)
+Requirement already satisfied: pluggy>=0.4.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from allure-python-commons==2.15.3->allure-pytest) (1.6.0)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=4.5.0->allure-pytest) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=4.5.0->allure-pytest) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=4.5.0->allure-pytest) (25.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=4.5.0->allure-pytest) (2.19.2)
+[PASS] allure-pytest
+
+Installing faker...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: faker in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (40.1.2)
+Requirement already satisfied: tzdata in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from faker) (2025.3)
+[PASS] faker
+
+Installing pytest-rerunfailures...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-rerunfailures in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (16.1)
+Requirement already satisfied: packaging>=17.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-rerunfailures) (25.0)
+Requirement already satisfied: pytest!=8.2.2,>=7.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-rerunfailures) (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest!=8.2.2,>=7.4->pytest-rerunfailures) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest!=8.2.2,>=7.4->pytest-rerunfailures) (2.3.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest!=8.2.2,>=7.4->pytest-rerunfailures) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest!=8.2.2,>=7.4->pytest-rerunfailures) (2.19.2)
+[PASS] pytest-rerunfailures
+
+Installing webdriver_manager...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: webdriver_manager in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (4.1.2)
+Requirement already satisfied: requests in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from webdriver_manager) (2.34.2)
+Requirement already satisfied: python-dotenv in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from webdriver_manager) (1.2.2)
+Requirement already satisfied: packaging in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from webdriver_manager) (25.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from requests->webdriver_manager) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from requests->webdriver_manager) (3.11)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from requests->webdriver_manager) (2.6.2)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from requests->webdriver_manager) (2026.1.4)
+[PASS] webdriver_manager
+
+Installing pytest-order...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-order in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (1.3.0)
+Requirement already satisfied: pytest>=6.2.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-order) (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.4->pytest-order) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.4->pytest-order) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.4->pytest-order) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.4->pytest-order) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=6.2.4->pytest-order) (2.19.2)
+[PASS] pytest-order
+
+Installing pytest-dependency...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pytest-dependency in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (0.6.1)
+Requirement already satisfied: setuptools in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-dependency) (82.0.1)
+Requirement already satisfied: pytest>=3.7.0 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest-dependency) (9.0.2)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=3.7.0->pytest-dependency) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=3.7.0->pytest-dependency) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=3.7.0->pytest-dependency) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=3.7.0->pytest-dependency) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Credence\AppData\Roaming\Python\Python314\site-packages (from pytest>=3.7.0->pytest-dependency) (2.19.2)
+[PASS] pytest-dependency
+
+Checking package dependencies...
+No broken requirements found.
+[PASS] Dependency check
+
+INSTALLED PACKAGE VERSIONS
+Package               Version
+--------------------- -----------
+allure-pytest         2.15.3
+allure-python-commons 2.15.3
+attrs                 25.4.0
+certifi               2026.1.4
+cffi                  2.0.0
+charset-normalizer    3.4.7
+colorama              0.4.6
+coverage              7.13.1
+et_xmlfile            2.0.0
+execnet               2.1.2
+Faker                 40.1.2
+h11                   0.16.0
+idna                  3.11
+iniconfig             2.3.0
+Jinja2                3.1.6
+MarkupSafe            3.0.3
+openpyxl              3.1.5
+outcome               1.3.0.post0
+packaging             25.0
+pip                   26.3.1
+pluggy                1.6.0
+pycparser             2.23
+Pygments              2.19.2
+PySocks               1.7.1
+pytest                9.0.2
+pytest-cov            7.0.0
+pytest-dependency     0.6.1
+pytest-faker          2.0.0
+pytest-html           4.1.1
+pytest-metadata       3.1.1
+pytest-order          1.3.0
+pytest-rerunfailures  16.1
+pytest-sugar          1.1.1
+pytest-xdist          3.8.0
+python-dotenv         1.2.2
+requests              2.34.2
+selenium              4.39.0
+setuptools            82.0.1
+sniffio               1.3.1
+sortedcontainers      2.4.0
+termcolor             3.3.0
+trio                  0.32.0
+trio-websocket        0.12.2
+typing_extensions     4.15.0
+tzdata                2025.3
+urllib3               2.6.2
+webdriver-manager     4.1.2
+websocket-client      1.9.0
+wsproto               1.3.2
+
+============================================================
+                     FINAL REPORT
+============================================================
+Pip upgrade        : PASSED
+Libraries attempted: 13
+Successful         : 13
+Failed             : 0
+Dependency check   : PASSED
+
+[PASS] pytest
+[PASS] selenium
+[PASS] pytest-xdist
+[PASS] pytest-html
+[PASS] pytest-sugar
+[PASS] pytest-cov
+[PASS] openpyxl
+[PASS] allure-pytest
+[PASS] faker
+[PASS] pytest-rerunfailures
+[PASS] webdriver_manager
+[PASS] pytest-order
+[PASS] pytest-dependency
+
+OVERALL STATUS: SUCCESS
+Finished: 22-12-2026 12:35:34.89

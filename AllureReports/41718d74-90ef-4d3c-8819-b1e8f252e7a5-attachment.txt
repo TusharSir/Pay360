@@ -1,0 +1,9 @@
+[32mINFO    [0m root:test_login.py:37 test_login_002 is Started
+[32mINFO    [0m root:test_login.py:38 Openning Browser
+[32mINFO    [0m root:test_login.py:40 Go to this Url--> https://apps.credence.in/digital-payments/
+[32mINFO    [0m root:test_login.py:43 Entering UserName--> credence001
+[32mINFO    [0m root:test_login.py:45 Entering Password--> Credence@001
+[32mINFO    [0m root:test_login.py:47 Click Login Button
+[32mINFO    [0m root:test_login.py:53 Click Sign Out Button
+[32mINFO    [0m root:test_login.py:54 test_sign_in_002 is passed
+[32mINFO    [0m root:test_login.py:61 test_sign_in_002 is completed

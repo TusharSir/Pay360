@@ -1,0 +1,10 @@
+[32mINFO    [0m root:test_dispute.py:24 test_TC_Disputes_001 is Started
+[32mINFO    [0m root:test_dispute.py:25 Openning Browser
+[32mINFO    [0m root:test_dispute.py:27 Go to this Url--> https://apps.credence.in/digital-payments/
+[32mINFO    [0m root:test_dispute.py:30 Entering UserName--> credence001
+[32mINFO    [0m root:test_dispute.py:32 Entering Password--> Credence@001
+[32mINFO    [0m root:test_dispute.py:34 Click Login Button
+[32mINFO    [0m root:test_dispute.py:37 Click on Disputes Chargebacks link
+[32mINFO    [0m root:test_dispute.py:39 check header Disputes and Chargebacks Page
+[32mINFO    [0m root:test_dispute.py:41 test_TC_Disputes_001 is passed
+[32mINFO    [0m root:test_dispute.py:45 test_TC_Disputes_001 is Completed
