@@ -65,7 +65,7 @@ class Test_dispute_Chargebacks:
         self.log.info("Clicked on Search button")
         self.tb_dc=Dispute_Grid(self.driver)
         if self.tb_dc.validate_search_record("668757") == True:
-            self
+
             self.driver.save_screenshot(
                 "Screenshots\\test_TC_Disputes_004_passed.png")
             allure.attach(self.driver.get_screenshot_as_png(),
