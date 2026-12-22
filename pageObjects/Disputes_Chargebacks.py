@@ -11,6 +11,7 @@ class Disputes_chargebacks_Class:
     button_search = "//button[normalize-space()='Search']"
     button_clear = "//button[normalize-space()='Clear']"
     h_dispute_chargebacks = "//h1[@id='page-title']"
+    button_sign_out = "//button[@id='logout']"
 
     def __init__(self,driver):
         self.driver = driver
@@ -26,6 +27,9 @@ class Disputes_chargebacks_Class:
 
     def click_clear(self):
         self.driver.find_element(By.XPATH,self.button_clear).click()
+
+    def click_sign_out(self):
+        self.driver.find_element(By.XPATH,self.button_sign_out).click()
 
     def dispute_header(self):
         try:

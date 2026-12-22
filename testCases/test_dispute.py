@@ -1,6 +1,6 @@
 import time
 
-
+import allure
 import pytest
 from faker import Faker
 
@@ -39,9 +39,11 @@ class Test_dispute_Chargebacks:
             self.log.info("check header Disputes and Chargebacks Page")
             self.driver.save_screenshot("Screenshots\\test_TC_Disputes_001_passed.png")
             self.log.info("test_TC_Disputes_001 is passed")
+            assert True
         else:
             self.driver.save_screenshot("Screenshots\\test_TC_Disputes_001_failed.png")
             self.log.info("test_TC_Disputes_001 is Failed")
+            assert False
         self.log.info("test_TC_Disputes_001 is Completed")
 
     def test_TC_Disputes_004(self):
@@ -59,13 +61,35 @@ class Test_dispute_Chargebacks:
         self.dc = Disputes_chargebacks_Class(self.driver)
         self.dc.click_link_dispute_chargebacks()
         self.log.info("Click on Disputes Chargebacks link")
-        self.dc.enter_search_records("667933")
+        self.dc.enter_search_records("668752")
         self.log.info("Entering Payment ID")
         self.dc.click_search()
         self.log.info("Clicked on Search button")
+        self.tb_dc=Dispute_Grid(self.driver)
+        if self.tb_dc.validate_search_record("668752") == True:
+            self.log.info("checking record")
+            self.driver.save_screenshot(
+                "Screenshots\\test_TC_Disputes_004_passed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_Page_title_001_passed",
+                          attachment_type=allure.attachment_type.PNG)
+            self.log.info("test_TC_Disputes_004 is passed")
+            assert True
+        else:
+            self.driver.save_screenshot(
+                "Screenshots\\test_TC_Disputes_004_passed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_Page_title_001_passed",
+                          attachment_type=allure.attachment_type.PNG)
+            self.log.info("test_TC_Disputes_004 is failed")
+            assert False
+        self.dc.click_clear()
+        self.log.info("click on clear search")
+        self.dc.click_sign_out()
+        self.log.info("click on clear sign out")
+        self.log.info("test_TC_Disputes_004 is Completed")
 
 
-        #sample line
 
 
 
