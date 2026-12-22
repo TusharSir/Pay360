@@ -3703,3 +3703,639 @@ L_001
 2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
 2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
 2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:15:23,313 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:15:23,313 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:15:23,313 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:15:23,332 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:15:23,332 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:15:23,332 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:15:23,798 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:15:23,798 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:15:23,798 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:15:23,966 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:15:23,966 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:15:23,966 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:15:24,052 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:15:24,052 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:15:24,052 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:15:24,179 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:15:24,179 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:15:24,179 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:15:24,585 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:15:24,585 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:15:24,585 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:15:24,679 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:15:24,679 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:15:24,679 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:15:24,766 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:15:24,766 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:15:24,766 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:19:58,163 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:19:58,163 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:19:58,163 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:19:58,271 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:19:58,271 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:19:58,271 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:19:59,190 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:19:59,190 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:19:59,190 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:19:59,473 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:19:59,473 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:19:59,473 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:19:59,625 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:19:59,625 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:19:59,625 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:19:59,823 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:19:59,823 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:19:59,823 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:20:00,488 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:20:00,488 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:20:00,488 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:20:00,646 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:20:00,646 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:20:00,646 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 17:20:01,170 - INFO -test_TC_Disputes_001 -45 -test_TC_Disputes_001 is Completed
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:20:01,324 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:20:01,483 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:01,483 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:01,483 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:01,652 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:20:01,652 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:20:01,652 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:20:15,941 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:20:15,941 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:20:15,941 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:20:15,953 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:20:15,953 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:20:15,953 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:20:21,082 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:21,082 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:21,082 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:23,035 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:20:23,035 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:20:23,035 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:20:23,044 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:20:23,044 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:20:23,044 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:20:23,045 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:20:23,094 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:20:23,249 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:23,249 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:23,249 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:20:23,476 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:20:23,476 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:20:23,476 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:20:23,592 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:20:23,592 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:20:23,592 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:20:23,745 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:20:23,745 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:20:23,745 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:20:25,136 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:20:25,137 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:20:25,137 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:20:25,137 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:20:50,640 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:20:50,640 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:20:50,640 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:20:50,642 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:20:50,642 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:20:50,642 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:20:51,465 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:20:51,465 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:20:51,465 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:20:51,810 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:20:51,810 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:20:51,810 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:20:52,754 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:20:52,754 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:20:52,754 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:20:53,569 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:20:53,569 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:20:53,569 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:20:53,997 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:20:53,997 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:20:53,997 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:20:54,518 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:20:54,518 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:20:54,518 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:20:59,785 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:20:59,785 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:20:59,785 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 17:21:02,712 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 17:21:26,972 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:21:26,972 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:21:26,972 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:21:26,973 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:21:26,973 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:21:26,973 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:21:27,432 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:21:27,432 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:21:27,432 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:21:27,924 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:21:27,924 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:21:27,924 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:21:29,680 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:21:29,680 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:21:29,680 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:21:30,206 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:21:30,206 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:21:30,206 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:21:30,984 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:21:30,984 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:21:30,984 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:21:31,534 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:21:31,534 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:21:31,534 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:21:31,726 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:21:31,726 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:21:31,726 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:24:55,838 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:24:55,838 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:24:55,838 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:24:55,924 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:24:55,924 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:24:55,924 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:24:56,388 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:24:56,388 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:24:56,388 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:24:56,648 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:24:56,648 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:24:56,648 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:24:56,773 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:24:56,773 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:24:56,773 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:24:56,929 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:24:56,929 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:24:56,929 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:24:57,480 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:24:57,480 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:24:57,480 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:24:57,668 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:24:57,668 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:24:57,668 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:24:57,790 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:24:57,790 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:24:57,790 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:25:48,248 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:25:49,108 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:25:49,108 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:25:49,108 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:25:49,365 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:25:49,365 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:25:49,365 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:25:49,561 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:25:49,561 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:25:49,561 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:25:49,725 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:25:49,725 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:25:49,725 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:25:50,104 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:25:50,104 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:25:50,104 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:25:50,373 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:25:50,373 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:25:50,373 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:25:50,662 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:25:50,662 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:25:50,662 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:25:51,475 - INFO -test_TC_Disputes_004 -68 -checking record
+2026-12-22 17:25:51,475 - INFO -test_TC_Disputes_004 -68 -checking record
+2026-12-22 17:25:51,475 - INFO -test_TC_Disputes_004 -68 -checking record
+2026-12-22 17:25:52,660 - INFO -test_TC_Disputes_004 -74 -test_TC_Disputes_004 is passed
+2026-12-22 17:25:52,660 - INFO -test_TC_Disputes_004 -74 -test_TC_Disputes_004 is passed
+2026-12-22 17:25:52,660 - INFO -test_TC_Disputes_004 -74 -test_TC_Disputes_004 is passed
+2026-12-22 17:25:52,851 - INFO -test_TC_Disputes_004 -85 -click on clear search
+2026-12-22 17:25:52,851 - INFO -test_TC_Disputes_004 -85 -click on clear search
+2026-12-22 17:25:52,851 - INFO -test_TC_Disputes_004 -85 -click on clear search
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -87 -click on clear sign out
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -87 -click on clear sign out
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -87 -click on clear sign out
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -88 -test_TC_Disputes_004 is Completed
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -88 -test_TC_Disputes_004 is Completed
+2026-12-22 17:25:53,303 - INFO -test_TC_Disputes_004 -88 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:06,029 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:06,029 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:06,029 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:06,127 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:06,127 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:06,127 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:06,931 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:06,931 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:06,931 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:07,250 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:07,250 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:07,250 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:07,428 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:07,428 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:07,428 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:07,668 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:07,668 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:07,668 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:08,126 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:08,126 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:08,126 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:08,254 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:08,254 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:08,254 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:09,492 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:23,975 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:23,975 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:23,975 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:23,976 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:23,976 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:23,976 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:24,292 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:24,292 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:24,292 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:24,434 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:24,434 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:24,434 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:24,533 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:24,533 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:24,533 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:24,624 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:24,624 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:24,624 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:24,994 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:24,994 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:24,994 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:25,062 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:25,062 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:25,062 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:25,137 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:25,137 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:25,137 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:25,734 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:25,734 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:25,734 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:26,358 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:26,358 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:26,358 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:26,442 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:26,442 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:26,442 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:26,513 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:26,513 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:26,513 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:26,514 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:26,514 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:26,514 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:35,042 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:35,042 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:35,042 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:35,043 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:35,043 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:35,043 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:35,334 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:35,334 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:35,334 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:35,495 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:35,495 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:35,495 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:27:35,609 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:35,609 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:35,609 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:27:35,725 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:35,725 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:35,725 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:27:36,022 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:36,022 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:36,022 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:27:36,133 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:36,133 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:36,133 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:27:36,218 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:36,218 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:36,218 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:27:36,542 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:36,542 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:36,542 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:27:37,466 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:37,466 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:37,466 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:27:37,539 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:37,539 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:37,539 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:27:37,610 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:37,610 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:37,610 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:27:37,611 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:37,611 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:37,611 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:27:50,865 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:50,865 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:50,865 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:27:50,866 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:50,866 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:50,866 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:27:51,328 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:51,328 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:51,328 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:51,530 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:51,530 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:51,530 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:27:51,670 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:51,670 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:51,670 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:27:51,817 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:51,817 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:51,817 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:27:52,151 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:52,151 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:52,151 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:27:52,189 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:52,189 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:52,189 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:27:54,066 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:54,066 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:54,066 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:27:54,067 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:54,067 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:54,067 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:54,419 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:27:54,566 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:54,566 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:27:54,566 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:05,959 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:28:05,959 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:28:05,959 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:28:05,961 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:28:05,961 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:28:05,961 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:28:06,770 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:06,770 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:06,770 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:11,768 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:28:11,768 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:28:11,768 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:28:11,792 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:28:11,792 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:28:11,792 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:28:11,799 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:28:11,855 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:28:11,855 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:28:11,855 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:28:11,856 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:28:11,856 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:28:11,856 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:28:12,005 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:12,005 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:12,005 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:28:12,333 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:28:12,333 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:28:12,333 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:28:12,537 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:28:12,537 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:28:12,537 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:28:12,703 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:28:12,703 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:28:12,703 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:28:13,550 - INFO -test_sign_in_002 -87 -test_sign_in_002 is failed
+2026-12-22 17:28:13,550 - INFO -test_sign_in_002 -87 -test_sign_in_002 is failed
+2026-12-22 17:28:13,550 - INFO -test_sign_in_002 -87 -test_sign_in_002 is failed
+2026-12-22 17:29:31,588 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:29:31,588 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:29:31,588 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:29:31,681 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:29:31,681 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:29:31,681 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:29:32,149 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:29:32,149 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:29:32,149 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:29:32,373 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:29:32,373 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:29:32,373 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:29:32,457 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:29:32,457 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:29:32,457 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:29:32,591 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:29:32,591 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:29:32,591 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:29:32,924 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:29:32,924 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:29:32,924 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:29:33,012 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:29:33,012 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:29:33,012 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:29:33,206 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:29:33,206 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:29:33,206 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:29:33,466 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:29:33,466 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:29:33,466 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:29:34,559 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:29:34,559 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:29:34,559 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:29:34,661 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:29:34,661 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:29:34,661 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:29:34,759 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:30:30,759 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:30:30,759 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:30:30,759 - INFO -test_sign_in_002 -64 -test_login_002 is Started
+2026-12-22 17:30:30,858 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:30:30,858 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:30:30,858 - INFO -test_sign_in_002 -65 -Openning Browser
+2026-12-22 17:30:32,622 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:30:32,622 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:30:32,622 - INFO -test_TC_Disputes_004 -50 -test_TC_Disputes_004 is Started
+2026-12-22 17:30:32,656 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:30:32,656 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:30:32,656 - INFO -test_TC_Disputes_004 -51 -Openning Browser
+2026-12-22 17:30:32,802 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:30:32,802 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:30:32,802 - INFO -test_TC_Disputes_001 -24 -test_TC_Disputes_001 is Started
+2026-12-22 17:30:32,806 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:30:32,806 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:30:32,806 - INFO -test_TC_Disputes_001 -25 -Openning Browser
+2026-12-22 17:30:32,962 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:30:32,962 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:30:32,962 - INFO -test_sign_up_003 -35 -test_sign_up_003 is Started
+2026-12-22 17:30:32,981 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:30:32,981 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:30:32,981 - INFO -test_sign_up_003 -36 -Openning Browser
+2026-12-22 17:30:34,798 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:30:34,798 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:30:34,798 - INFO -test_Page_title_001 -30 -test_Page_Title_001 is started
+2026-12-22 17:30:34,874 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:30:34,874 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:30:34,874 - INFO -test_Page_title_001 -31 -Openning Browser
+2026-12-22 17:30:40,299 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:40,299 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:40,299 - INFO -test_Page_title_001 -33 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:40,532 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:40,532 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:40,532 - INFO -test_TC_Disputes_001 -27 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:43,088 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:30:43,088 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:30:43,088 - INFO -test_TC_Disputes_001 -30 -Entering UserName--> credence001
+2026-12-22 17:30:43,637 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:30:43,637 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:30:43,637 - INFO -test_TC_Disputes_001 -32 -Entering Password--> Credence@001
+2026-12-22 17:30:43,765 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:30:43,765 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:30:43,765 - INFO -test_Page_title_001 -41 -test_Page_Title_001 is Passed
+2026-12-22 17:30:43,813 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:30:43,813 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:30:43,813 - INFO -test_Page_title_001 -42 -Page Title is Credence Pay360 | Digital Payments & Cards
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -50 -test_Page_Title_001 is Failed
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:30:43,814 - INFO -test_Page_title_001 -51 -test_Page_Title_001 is Completed
+2026-12-22 17:30:44,164 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:30:44,164 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:30:44,164 - INFO -test_TC_Disputes_001 -34 -Click Login Button
+2026-12-22 17:30:49,914 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:49,914 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:49,914 - INFO -test_sign_in_002 -67 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:51,371 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:30:51,371 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:30:51,371 - INFO -test_sign_up_003 -38 -Go to this Url--> https://apps.credence.in/digital-payments/#signup-panel
+2026-12-22 17:30:53,581 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:30:53,581 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:30:53,581 - INFO -test_TC_Disputes_001 -37 -Click on Disputes Chargebacks link
+2026-12-22 17:30:53,851 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:30:53,851 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:30:53,851 - INFO -test_sign_in_002 -70 -Entering UserName--> credence001
+2026-12-22 17:30:53,994 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:30:53,994 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:30:53,994 - INFO -test_sign_up_003 -41 -Entering FullName--> 
+2026-12-22 17:30:54,022 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:30:54,022 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:30:54,022 - INFO -test_TC_Disputes_001 -39 -check header Disputes and Chargebacks Page
+2026-12-22 17:30:54,828 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:30:54,828 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:30:54,828 - INFO -test_TC_Disputes_001 -41 -test_TC_Disputes_001 is passed
+2026-12-22 17:30:54,829 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:30:54,829 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:30:54,829 - INFO -test_TC_Disputes_001 -47 -test_TC_Disputes_001 is Completed
+2026-12-22 17:30:55,159 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:30:55,159 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:30:55,159 - INFO -test_sign_in_002 -72 -Entering Password--> Credence@001
+2026-12-22 17:30:55,307 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:30:55,307 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:30:55,307 - INFO -test_sign_up_003 -43 -Entering Username--> 
+2026-12-22 17:30:56,188 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:30:56,188 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:30:56,188 - INFO -test_sign_in_002 -74 -Click Login Button
+2026-12-22 17:30:58,414 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:58,414 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:58,414 - INFO -test_TC_Disputes_004 -53 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:30:58,856 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:30:58,856 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:30:58,856 - INFO -test_sign_up_003 -45 -Select Dropdown as ADMIN
+2026-12-22 17:30:59,079 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:30:59,079 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:30:59,079 - INFO -test_TC_Disputes_004 -56 -Entering UserName--> credence001
+2026-12-22 17:30:59,477 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:30:59,477 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:30:59,477 - INFO -test_TC_Disputes_004 -58 -Entering Password--> Credence@001
+2026-12-22 17:30:59,537 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:30:59,537 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:30:59,537 - INFO -test_sign_up_003 -47 -Entering Password--> 
+2026-12-22 17:30:59,772 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:30:59,772 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:30:59,772 - INFO -test_TC_Disputes_004 -60 -Click Login Button
+2026-12-22 17:30:59,926 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:30:59,926 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:30:59,926 - INFO -test_sign_up_003 -49 -Entering confirm_pass--> 
+2026-12-22 17:31:00,369 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:31:00,369 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:31:00,369 - INFO -test_TC_Disputes_004 -63 -Click on Disputes Chargebacks link
+2026-12-22 17:31:00,502 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:31:00,502 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:31:00,502 - INFO -test_sign_in_002 -83 -Click Sign Out Button
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -84 -test_sign_in_002 is passed
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:31:00,504 - INFO -test_sign_in_002 -95 -test_sign_in_002 is completed
+2026-12-22 17:31:00,747 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:31:00,747 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:31:00,747 - INFO -test_TC_Disputes_004 -65 -Entering Payment ID
+2026-12-22 17:31:01,018 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:31:01,018 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:31:01,018 - INFO -test_TC_Disputes_004 -67 -Clicked on Search button
+2026-12-22 17:31:01,844 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:31:01,844 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:31:01,844 - INFO -test_TC_Disputes_004 -70 -checking record
+2026-12-22 17:31:03,005 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:31:03,005 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:31:03,005 - INFO -test_TC_Disputes_004 -76 -test_TC_Disputes_004 is passed
+2026-12-22 17:31:03,482 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:31:03,482 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:31:03,482 - INFO -test_TC_Disputes_004 -87 -click on clear search
+2026-12-22 17:31:03,922 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:31:03,922 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:31:03,922 - INFO -test_TC_Disputes_004 -89 -click on clear sign out
+2026-12-22 17:31:03,923 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:31:03,923 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:31:03,923 - INFO -test_TC_Disputes_004 -90 -test_TC_Disputes_004 is Completed
+2026-12-22 17:31:05,557 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:31:05,557 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:31:05,557 - INFO -test_sign_up_003 -51 -CLicking Create Account--> 
+2026-12-22 17:31:10,080 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:31:10,080 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:31:10,080 - INFO -test_sign_up_003 -59 -test_sign_up_003 is Passed
+2026-12-22 17:31:10,082 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 17:31:10,082 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
+2026-12-22 17:31:10,082 - INFO -test_sign_up_003 -69 -test_sign_in_003 is completed
