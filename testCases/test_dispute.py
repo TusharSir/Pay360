@@ -1,6 +1,6 @@
 import time
 
-
+import allure
 import pytest
 from faker import Faker
 
@@ -63,9 +63,23 @@ class Test_dispute_Chargebacks:
         self.log.info("Entering Payment ID")
         self.dc.click_search()
         self.log.info("Clicked on Search button")
+        self.tb_dc=Dispute_Grid(self.driver)
+        if self.tb_dc.validate_search_record("667933") == True:
+            self.driver.save_screenshot(
+                "Screenshots\\test_TC_Disputes_004_passed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_Page_title_001_passed",
+                          attachment_type=allure.attachment_type.PNG)
+            assert True
+        else:
+            self.driver.save_screenshot(
+                "Screenshots\\test_TC_Disputes_004_passed.png")
+            allure.attach(self.driver.get_screenshot_as_png(),
+                          name="test_Page_title_001_passed",
+                          attachment_type=allure.attachment_type.PNG)
+            assert False
 
 
-        #sample line
 
 
 
