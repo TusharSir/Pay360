@@ -91,6 +91,7 @@ class Test_Login:
                           name="test_login_002_failed",
                           attachment_type=allure.attachment_type.PNG)
             assert False
+
         self.log.info("test_sign_in_002 is completed")
 
 

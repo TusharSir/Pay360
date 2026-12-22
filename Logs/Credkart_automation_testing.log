@@ -3595,3 +3595,111 @@ L_001
 2026-12-22 16:19:21,596 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
 2026-12-22 16:19:21,596 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
 2026-12-22 16:19:21,596 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:55:28,661 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:55:28,661 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:55:28,661 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:55:28,703 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:55:28,703 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:55:28,703 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:55:29,127 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:55:29,127 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:55:29,127 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:55:29,415 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:55:29,415 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:55:29,415 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:55:29,699 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:55:29,699 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:55:29,699 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:55:29,970 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:55:29,970 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:55:29,970 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:55:30,346 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:55:30,346 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:55:30,346 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:55:30,539 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:55:30,539 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:55:30,539 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:55:30,737 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:55:30,737 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:55:30,737 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:58:30,256 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:58:30,256 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:58:30,256 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 16:58:30,278 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:58:30,278 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:58:30,278 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 16:58:30,756 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:58:30,756 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:58:30,756 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 16:58:30,892 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:58:30,892 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:58:30,892 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 16:58:30,990 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:58:30,990 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:58:30,990 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 16:58:31,137 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:58:31,137 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:58:31,137 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 16:58:31,410 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:58:31,410 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:58:31,410 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 16:58:31,495 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:58:31,495 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:58:31,495 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 16:58:31,692 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:58:31,692 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 16:58:31,692 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:04:52,431 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:04:52,431 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:04:52,431 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:04:52,444 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:04:52,444 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:04:52,444 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:04:52,873 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:04:52,873 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:04:52,873 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:04:53,009 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:04:53,009 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:04:53,009 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:04:53,097 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:04:53,097 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:04:53,097 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:04:53,211 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:04:53,211 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:04:53,211 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:04:53,769 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:04:53,769 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:04:53,769 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:04:53,913 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:04:53,913 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:04:53,913 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:04:54,027 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:04:54,027 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:04:54,027 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:08:02,918 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:08:02,918 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:08:02,918 - INFO -test_TC_Disputes_004 -48 -test_TC_Disputes_004 is Started
+2026-12-22 17:08:03,016 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:08:03,016 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:08:03,016 - INFO -test_TC_Disputes_004 -49 -Openning Browser
+2026-12-22 17:08:03,349 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:08:03,349 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:08:03,349 - INFO -test_TC_Disputes_004 -51 -Go to this Url--> https://apps.credence.in/digital-payments/
+2026-12-22 17:08:03,525 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:08:03,525 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:08:03,525 - INFO -test_TC_Disputes_004 -54 -Entering UserName--> credence001
+2026-12-22 17:08:03,676 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:08:03,676 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:08:03,676 - INFO -test_TC_Disputes_004 -56 -Entering Password--> Credence@001
+2026-12-22 17:08:03,777 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:08:03,777 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:08:03,777 - INFO -test_TC_Disputes_004 -58 -Click Login Button
+2026-12-22 17:08:04,063 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:08:04,063 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:08:04,063 - INFO -test_TC_Disputes_004 -61 -Click on Disputes Chargebacks link
+2026-12-22 17:08:04,146 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:08:04,146 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:08:04,146 - INFO -test_TC_Disputes_004 -63 -Entering Payment ID
+2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
+2026-12-22 17:08:04,243 - INFO -test_TC_Disputes_004 -65 -Clicked on Search button
