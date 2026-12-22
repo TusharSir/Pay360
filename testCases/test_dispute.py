@@ -63,9 +63,8 @@ class Test_dispute_Chargebacks:
         self.log.info("Entering Payment ID")
         self.dc.click_search()
         self.log.info("Clicked on Search button")
+        self.tb_dc=Dispute_Grid(self.driver)
 
-
-        #sample line
 
 
 
