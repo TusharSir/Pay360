@@ -1,5 +1,6 @@
 import time
 
+from selenium.common import TimeoutException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
@@ -106,14 +107,14 @@ class Dispute_Grid:
         self.driver = driver
 
     def validate_search_record(self, value):
-        WebDriverWait(self.driver, 10).until(
-            expected_conditions.visibility_of_element_located((By.XPATH, "//table"))
-        )
-        records= self.driver.find_elements(By.XPATH, self.table_values)
-        for r in records:
-            if r.text.strip() == value:
-                return True
-        return False
+        cell_xpath = f"//table//tbody//td[normalize-space()='{value}']"
+        try:
+            WebDriverWait(self.driver, 10).until(
+                expected_conditions.visibility_of_element_located((By.XPATH, cell_xpath))
+            )
+            return True
+        except TimeoutException:
+            return False
 
 
 
