@@ -14,10 +14,11 @@ class Test_Refund(Base_class):
         if self.refund.refund_page_title()== "Refund management":
             assert True
         else:
-            self.driver.save_screenshot("Screenshots\\verify_refund_page_title.png")
+            self.driver.save_screenshot("Screenshots\\verify_refund_page_title_fail.png")
 
     def test_create_refund(self):
         payment_id=669105
+        self.login()
         self.cr= create_refund(self.driver)
         self.cr.click_create_refund()
         self.cr.enter_payment_id(payment_id)
