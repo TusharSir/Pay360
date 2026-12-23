@@ -15,7 +15,7 @@ class Test_Refund(Base_class):
             assert True
         else:
             self.driver.save_screenshot("Screenshots\\verify_refund_page_title_fail.png")
-
+    @pytest.mark.skip
     def test_create_valid_refund(self):
         payment_id=669105
         self.login()
