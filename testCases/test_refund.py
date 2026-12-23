@@ -16,13 +16,13 @@ class Test_Refund(Base_class):
         else:
             self.driver.save_screenshot("Screenshots\\verify_refund_page_title_fail.png")
 
-    def test_create_refund(self):
+    def test_create_valid_refund(self):
         payment_id=669105
         self.login()
         self.cr= create_refund(self.driver)
         self.cr.click_create_refund()
         self.cr.enter_payment_id(payment_id)
-        self.cr.enter_refund_amount(50)
+        self.cr.enter_refund_amount(1)
         self.cr.click_submit_button()
         if self.cr.submit_message()==f'Success: Create refund completed. ID: {payment_id}':
             print('refund created successfully')
