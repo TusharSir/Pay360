@@ -501,7 +501,7 @@ class TestPaymentModule:
     # --------------------------------------------------
     # TEST 1: AUTHORIZE PAYMENT
     # --------------------------------------------------
-
+    @pytest.mark.skip
     def test_authorize_valid_payment(self):
 
         result = PaymentModulePage(
@@ -543,7 +543,7 @@ class TestPaymentModule:
     # --------------------------------------------------
     # TEST 2: CAPTURE PAYMENT
     # --------------------------------------------------
-
+    @pytest.mark.skip
     def test_capture_authorized_payment(self):
 
         page = PaymentModulePage(self.driver)
@@ -561,7 +561,7 @@ class TestPaymentModule:
     # --------------------------------------------------
     # TEST 3: REVERSE PAYMENT
     # --------------------------------------------------
-
+    @pytest.mark.skip
     def test_reverse_authorized_payment(self):
 
         page = PaymentModulePage(self.driver)

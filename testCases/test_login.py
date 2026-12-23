@@ -95,3 +95,4 @@ class Test_Login:
         self.log.info("test_sign_in_002 is completed")
 
 
+# pytest -v -s -n=auto

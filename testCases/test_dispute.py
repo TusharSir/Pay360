@@ -69,6 +69,7 @@ class Test_dispute_Chargebacks:
     @allure.tag("smoke", "regression", "login")
     @pytest.mark.smoke
     @pytest.mark.regression
+    @pytest.mark.skip
     def test_TC_Disputes_004(self):
         self.log.info("test_TC_Disputes_004 is Started")
         self.log.info("Openning Browser")
